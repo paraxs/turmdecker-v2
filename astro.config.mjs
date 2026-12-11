@@ -21,6 +21,6 @@ export default defineConfig({
   integrations: [
     tailwind({ applyBaseStyles: false }),
     sitemap(),
-    compress(),
+    compress({ Exclude: ['openai-business-profile-[a-f0-9]{64}[.]html$'] }),
   ],
 });
